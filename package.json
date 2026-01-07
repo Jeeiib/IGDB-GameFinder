@@ -1,0 +1,20 @@
+{
+  "name": "igdb-game-search",
+  "version": "1.0.0",
+  "description": "Application de recherche de jeux vidéo avec l'API IGDB",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "npx serve src",
+    "dev": "concurrently \"npm run watch\" \"npm run serve\""
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "concurrently": "^8.2.0",
+    "serve": "^14.2.0"
+  },
+  "keywords": ["igdb", "games", "typescript", "spa"],
+  "author": "",
+  "license": "MIT"
+}
